@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практическая № 4 — каталог учебных проектов</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><span class="brand-icon" aria-hidden="true">◈</span> <span>study<span class="brand-light">/projects</span></span></a>
+      <nav aria-label="Главное меню">
+        <a href="#projects" class="nav-active">Каталог</a>
+        <a href="#project-info">О проекте</a>
+        <a href="#footer">Контакты</a>
+      </nav>
+      <span class="header-note">Практическая работа № 4</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <span class="eyebrow">Веб-разработка и дизайн · Модуль 4</span>
+        <h1 id="page-title">Каталог учебных<br class="desktop-break"> проектов</h1>
+        <p>Изучайте реальные примеры интерфейсов. Сравнивайте технологии, сложность и состав задач.</p>
+      </div>
+      <div class="hero-stat">
+        <strong>08</strong>
+        <span>проектов для практики<br>и самостоятельной работы</span>
+      </div>
+    </section>
+
+    <section class="favorites" aria-labelledby="favorites-title">
+      <div class="favorites-heading">
+        <h2 id="favorites-title">Избранные проекты</h2>
+        <p>Выбрано: <strong>3</strong></p>
+      </div>
+      <ul class="favorite-list">
+        <li><a href="#compare-help">Help Desk</a></li>
+        <li><a href="#compare-eco">EcoMonitor</a></li>
+        <li><a href="#compare-routes">CityRoutes</a></li>
+      </ul>
+      <a class="favorites-clear" role="link" aria-disabled="true">Очистить выбор</a>
+    </section>
+
+    <div class="content-layout">
+      <aside class="filters" aria-labelledby="filters-title">
+        <div class="sidebar-title">
+          <h2 id="filters-title">Фильтры</h2>
+          <span aria-hidden="true">↗</span>
+        </div>
+        <form class="filter-form">
+          <label class="filter-search" for="query">Поиск проекта
+            <input id="query" name="query" type="search" placeholder="Название">
+          </label>
+          <fieldset>
+            <legend>Тип проекта</legend>
+            <label><input type="checkbox" name="category" value="all" checked> Все проекты <span>8</span></label>
+            <label><input type="checkbox" name="category" value="web"> Веб-приложение <span>3</span></label>
+            <label><input type="checkbox" name="category" value="interface"> Интерфейс <span>3</span></label>
+            <label><input type="checkbox" name="category" value="analytics"> Аналитика <span>2</span></label>
+          </fieldset>
+          <fieldset>
+            <legend>Сложность</legend>
+            <label><input type="checkbox" name="level" value="basic"> Базовый</label>
+            <label><input type="checkbox" name="level" value="medium"> Средний</label>
+            <label><input type="checkbox" name="level" value="complex"> Сложный</label>
+          </fieldset>
+          <button type="reset" class="reset">Сбросить фильтры</button>
+        </form>
+        <div class="aside-tip">
+          <span aria-hidden="true">ⓘ</span>
+          <p>Карточки должны одинаково выглядеть даже при разной длине описания.</p>
+        </div>
+      </aside>
+
+      <section id="projects" class="projects" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Раздел 01 / Каталог</span>
+            <h2 id="catalog-title">Проекты <span class="count">(8)</span></h2>
+          </div>
+          <div class="sort">
+            <label for="sort">Сортировка</label>
+            <select id="sort">
+              <option>По названию</option>
+              <option>По сложности</option>
+            </select>
+          </div>
+        </div>
+        <div class="cards-grid">
+          <article class="project-card" id="project-help" tabindex="-1">
+            <img class="project-cover" src="assets/help.svg" alt="Иллюстрация проекта Help Desk" width="640" height="360">
+            <div class="project-body">
+              <div class="card-top">
+                <span class="badge">Веб-приложение</span>
+                <span class="level">Средний</span>
+              </div>
+              <h3>Help Desk</h3>
+              <p class="project-description">Сервис обработки заявок</p>
+              <p class="tech">Java · Spring Boot</p>
+              <div class="card-meta">
+                <span>8 задач</span>
+                <time datetime="2026-10-12">12 окт 2026</time>
+              </div>
+              <a class="card-link" href="#project-info">Подробнее <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card" id="project-tasks" tabindex="-1">
+            <img class="project-cover" src="assets/tasks.svg" alt="Иллюстрация проекта TaskFlow" width="640" height="360">
+            <div class="project-body">
+              <div class="card-top">
+                <span class="badge">Интерфейс</span>
+                <span class="level">Базовый</span>
+              </div>
+              <h3>TaskFlow</h3>
+              <p class="project-description">Доска задач команды</p>
+              <p class="tech">React · TypeScript</p>
+              <div class="card-meta">
+                <span>6 задач</span>
+                <time datetime="2026-10-16">16 окт 2026</time>
+              </div>
+              <a class="card-link" href="#project-info">Подробнее <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card" id="project-eco" tabindex="-1">
+            <img class="project-cover" src="assets/eco.svg" alt="Иллюстрация проекта EcoMonitor" width="640" height="360">
+            <div class="project-body">
+              <div class="card-top">
+                <span class="badge">Аналитика</span>
+                <span class="level">Сложный</span>
+              </div>
+              <h3>EcoMonitor</h3>
+              <p class="project-description">Мониторинг городской среды</p>
+              <p class="tech">Python · FastAPI</p>
+              <div class="card-meta">
+                <span>10 задач</span>
+                <time datetime="2026-10-18">18 окт 2026</time>
+              </div>
+              <a class="card-link" href="#project-info">Подробнее <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card" id="project-books" tabindex="-1">
+            <img class="project-cover" src="assets/books.svg" alt="Иллюстрация проекта BookSpace" width="640" height="360">
+            <div class="project-body">
+              <div class="card-top">
+                <span class="badge">Веб-приложение</span>
+                <span class="level">Базовый</span>
+              </div>
+              <h3>BookSpace</h3>
+              <p class="project-description">Каталог электронной библиотеки</p>
+              <p class="tech">HTML · CSS · JS</p>
+              <div class="card-meta">
+                <span>5 задач</span>
+                <time datetime="2026-10-21">21 окт 2026</time>
+              </div>
+              <a class="card-link" href="#project-info">Подробнее <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card" id="project-finance" tabindex="-1">
+            <img class="project-cover" src="assets/finance.svg" alt="Иллюстрация проекта FinTrack" width="640" height="360">
+            <div class="project-body">
+              <div class="card-top">
+                <span class="badge">Аналитика</span>
+                <span class="level">Средний</span>
+              </div>
+              <h3>FinTrack</h3>
+              <p class="project-description">Личный учёт расходов</p>
+              <p class="tech">Vue · PostgreSQL</p>
+              <div class="card-meta">
+                <span>7 задач</span>
+                <time datetime="2026-10-24">24 окт 2026</time>
+              </div>
+              <a class="card-link" href="#project-info">Подробнее <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card" id="project-events" tabindex="-1">
+            <img class="project-cover" src="assets/events.svg" alt="Иллюстрация проекта EventHub" width="640" height="360">
+            <div class="project-body">
+              <div class="card-top">
+                <span class="badge">Интерфейс</span>
+                <span class="level">Сложный</span>
+              </div>
+              <h3>EventHub</h3>
+              <p class="project-description">Платформа мероприятий</p>
+              <p class="tech">Next.js · Prisma</p>
+              <div class="card-meta">
+                <span>9 задач</span>
+                <time datetime="2026-10-27">27 окт 2026</time>
+              </div>
+              <a class="card-link" href="#project-info">Подробнее <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card" id="project-notes" tabindex="-1">
+            <img class="project-cover" src="assets/notes.svg" alt="Иллюстрация проекта StudyNotes" width="640" height="360">
+            <div class="project-body">
+              <div class="card-top">
+                <span class="badge">Веб-приложение</span>
+                <span class="level">Средний</span>
+              </div>
+              <h3>StudyNotes</h3>
+              <p class="project-description">Совместные конспекты</p>
+              <p class="tech">Java · Thymeleaf</p>
+              <div class="card-meta">
+                <span>8 задач</span>
+                <time datetime="2026-10-30">30 окт 2026</time>
+              </div>
+              <a class="card-link" href="#project-info">Подробнее <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card" id="project-routes" tabindex="-1">
+            <img class="project-cover" src="assets/routes.svg" alt="Иллюстрация проекта CityRoutes" width="640" height="360">
+            <div class="project-body">
+              <div class="card-top">
+                <span class="badge">Интерфейс</span>
+                <span class="level">Сложный</span>
+              </div>
+              <h3>CityRoutes</h3>
+              <p class="project-description">Планировщик городских маршрутов</p>
+              <p class="tech">JS · OpenStreetMap</p>
+              <div class="card-meta">
+                <span>11 задач</span>
+                <time datetime="2026-11-02">2 ноя 2026</time>
+              </div>
+              <a class="card-link" href="#project-info">Подробнее <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="pagination">
+          <span>Показано 8 из 8 проектов</span>
+          <a href="#projects">Все проекты <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </div>
+
+    <section class="comparison" aria-labelledby="comparison-title">
+      <h2 id="comparison-title">Сравнение проектов</h2>
+      <div class="comparison-grid">
+        <article class="comparison-card" id="compare-help" tabindex="-1" aria-labelledby="compare-help-title">
+          <div class="comparison-card-heading">
+            <p class="badge">Веб-приложение</p>
+            <h3 id="compare-help-title">Help Desk</h3>
+          </div>
+          <dl class="comparison-facts">
+            <div>
+              <dt>Сложность</dt>
+              <dd>Средняя</dd>
+            </div>
+            <div>
+              <dt>Срок выполнения</dt>
+              <dd>5 недель</dd>
+            </div>
+            <div class="comparison-stack">
+              <dt>Стек технологий</dt>
+              <dd>
+                <ul role="list">
+                  <li>Java</li>
+                  <li>Spring Boot</li>
+                  <li>PostgreSQL</li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+          <a class="card-link comparison-link" href="#project-help" aria-label="Открыть проект Help Desk">Открыть проект <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="comparison-card" id="compare-eco" tabindex="-1" aria-labelledby="compare-eco-title">
+          <div class="comparison-card-heading">
+            <p class="badge">Аналитика</p>
+            <h3 id="compare-eco-title">EcoMonitor</h3>
+          </div>
+          <dl class="comparison-facts">
+            <div>
+              <dt>Сложность</dt>
+              <dd>Высокая</dd>
+            </div>
+            <div>
+              <dt>Срок выполнения</dt>
+              <dd>7 недель</dd>
+            </div>
+            <div class="comparison-stack">
+              <dt>Стек технологий</dt>
+              <dd>
+                <ul role="list">
+                  <li>JavaScript</li>
+                  <li>API</li>
+                  <li>Charts</li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+          <a class="card-link comparison-link" href="#project-eco" aria-label="Открыть проект EcoMonitor">Открыть проект <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="comparison-card" id="compare-routes" tabindex="-1" aria-labelledby="compare-routes-title">
+          <div class="comparison-card-heading">
+            <p class="badge">Интерфейс</p>
+            <h3 id="compare-routes-title">CityRoutes</h3>
+          </div>
+          <dl class="comparison-facts">
+            <div>
+              <dt>Сложность</dt>
+              <dd>Средняя</dd>
+            </div>
+            <div>
+              <dt>Срок выполнения</dt>
+              <dd>4 недели</dd>
+            </div>
+            <div class="comparison-stack">
+              <dt>Стек технологий</dt>
+              <dd>
+                <ul role="list">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+          <a class="card-link comparison-link" href="#project-routes" aria-label="Открыть проект CityRoutes">Открыть проект <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature" id="project-info" aria-labelledby="feature-title">
+      <div class="feature-inner">
+        <div class="feature-copy">
+          <span class="eyebrow">Раздел 02 / Специальный блок</span>
+          <h2 id="feature-title">От макета<br>к адаптивной системе</h2>
+          <p>Один интерфейс должен уверенно работать на телефоне, планшете и большом мониторе. Важна не только ширина карточки — меняются расположение, порядок и композиция блоков.</p>
+          <div class="feature-actions">
+            <a href="#projects" class="primary">К каталогу <span aria-hidden="true">↗</span></a>
+            <a href="#footer" class="secondary">Критерии проверки <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="feature-panel">
+          <div class="mini-title"><span>Проверка адаптивности</span><span>01–06</span></div>
+          <ul class="viewport-bars" role="list">
+            <li style="--w:18%">320</li>
+            <li style="--w:26%">375</li>
+            <li style="--w:48%">768</li>
+            <li style="--w:64%">1024</li>
+            <li style="--w:88%">1440</li>
+            <li style="--w:100%">1920</li>
+          </ul>
+          <p>Шесть контрольных ширин экрана</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <strong>study/projects</strong>
+      <span>Grid · Flexbox · Container Queries</span>
+      <span>Учебный макет · 2026</span>
+    </div>
+  </footer>
+</body>
+</html>
